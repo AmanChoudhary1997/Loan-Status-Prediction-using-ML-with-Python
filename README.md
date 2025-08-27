@@ -86,6 +86,7 @@ The dataset contains the following columns:
     - Predict eligibility for new user input.
 
 ---
+![Image](https://github.com/user-attachments/assets/2d1d8e2d-f7db-4fba-827b-832f4b0cf8d5)
 
 ## 📊 **Model Performance**
 - **Training Accuracy:** ~ Depends on dataset  
