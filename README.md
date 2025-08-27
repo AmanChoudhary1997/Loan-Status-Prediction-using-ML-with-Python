@@ -4,6 +4,8 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-SVM-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+![Image](https://github.com/user-attachments/assets/39e87310-4aee-4826-8922-ffcd5715d85d)
+
 ---
 
 ## 📌 **Project Overview**
